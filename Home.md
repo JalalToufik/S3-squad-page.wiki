@@ -12,3 +12,4 @@ Welcome to the S3-your-tribe-for-life-squad-page wiki!
 [4. Integreren 📌](https://github.com/jtoufik/S3-your-tribe-for-life-squad-page/wiki/4.-Integreren-📌)
 
 [5. Testen 👥](https://github.com/jtoufik/S3-your-tribe-for-life-squad-page/wiki/5.-Testen-👥)
+
