@@ -2,3 +2,6 @@ Welcome to the S3-your-tribe-for-life-squad-page wiki!
 
 
 [1. Analyseren 🔎](https://github.com/jtoufik/S3-your-tribe-for-life-squad-page/wiki/1.-Analyseren-🔎)
+
+
+[2. Ontwerpen 🎨](https://github.com/jtoufik/S3-your-tribe-for-life-squad-page/wiki/2.-Ontwerpen-🎨)
