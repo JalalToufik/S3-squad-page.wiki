@@ -9,3 +9,4 @@ Welcome to the S3-your-tribe-for-life-squad-page wiki!
 [3. Bouwen 🛠](https://github.com/jtoufik/S3-your-tribe-for-life-squad-page/wiki/3.-Bouwen-🛠)
 
 
+[4. Integreren 📌](https://github.com/jtoufik/S3-your-tribe-for-life-squad-page/wiki/4.-Integreren-📌)
