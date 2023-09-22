@@ -15,5 +15,5 @@ Welcome to the S3-your-tribe-for-life-squad-page wiki ⬇️
 
 [6. Weekly Log 📝](https://github.com/jtoufik/S3-squad-page/wiki/6.-Daily-Log-📝)
 
-[7. Kampvuursessie 🔥🌪](https://github.com/jtoufik/S3-squad-page/wiki/Kampvuursessie-Feedback-🔥🌪/_edit)
+[7. Kampvuursessie 🔥🌪](https://github.com/jtoufik/S3-squad-page/wiki/7.-Kampvuursessie-Feedback-🔥🌪)
 
